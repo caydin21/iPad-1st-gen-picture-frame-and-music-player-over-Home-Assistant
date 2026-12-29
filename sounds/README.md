@@ -8,6 +8,7 @@ MP3, mono, 24 kHz, 48 kbps.
 | File | Text |
 | --- | --- |
 | `camasirlar-hazir.mp3` | Çamaşırlar hazır, makineden çıkartabilirsin. |
+| `camasirlari-asmayi-unutma.mp3` | Çamaşırları asmayı unutma. |
 
 Played with `script.echo_play_sound` (Alexa Media Player):
 
