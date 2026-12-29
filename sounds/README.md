@@ -2,7 +2,7 @@
 
 Short Turkish announcements that Home Assistant plays on the Amazon Echo devices
 (Alexa can't speak Turkish itself). Each file is made once with Home Assistant's
-Google AI TTS and converted to the format Alexa's `<audio>` tag needs:
+Google AI TTS (voice: Aoede, so all of them sound like the same person) and converted to the format Alexa's `<audio>` tag needs:
 MP3, mono, 24 kHz, 48 kbps.
 
 | File | Text |
